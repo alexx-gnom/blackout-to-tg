@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nНехай твоя інтуїція сьогодні працює краще, ніж автоматичні виправлення в телефоні.\n\n🎉 Сьогодні відзначаємо:\n🎈 День червоної планети",
+    "caption": "Доброго ранку! ☀️\n\nНехай усе сьогодні складається настільки вдало, що навіть єхидний коментар не знадобиться.\n\n🎉 Сьогодні відзначаємо:\n🎈 День електронних привітань",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/autumn/31.jpg",
-    "image_file": "morning/pict/autumn/31.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/autumn/71.jpg",
+    "image_file": "morning/pict/autumn/71.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Хай думки припинять змагання за звання найважливішої.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/64.jpg",
-    "image_file": "evening/pict/64.jpg"
+    "caption": "Знімай корону відповідальності. Вона заважає спати.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/30.jpg",
+    "image_file": "evening/pict/30.jpg"
   },
   "holidays": [
     {
       "type": "F",
-      "name": "День червоної планети"
+      "name": "День електронних привітань"
     }
   ],
   "birthdays": []
