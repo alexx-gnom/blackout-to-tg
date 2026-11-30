@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nНехай усе сьогодні складається настільки вдало, що навіть єхидний коментар не знадобиться.\n\n🎉 Сьогодні відзначаємо:\n🎈 День електронних привітань",
+    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб хтось нарешті винайшов кнопку «зробити всі справи й піти гуляти».\n\n🎉 Сьогодні відзначаємо:\n🎈 Міжнародний день захисту інформації",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/autumn/71.jpg",
-    "image_file": "morning/pict/autumn/71.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/autumn/74.jpg",
+    "image_file": "morning/pict/autumn/74.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Знімай корону відповідальності. Вона заважає спати.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/30.jpg",
-    "image_file": "evening/pict/30.jpg"
+    "caption": "Хай плани на завтра будуть добрими, а ніч — ще добрішою.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/26.jpg",
+    "image_file": "evening/pict/26.jpg"
   },
   "holidays": [
     {
       "type": "F",
-      "name": "День електронних привітань"
+      "name": "Міжнародний день захисту інформації"
     }
   ],
   "birthdays": []
