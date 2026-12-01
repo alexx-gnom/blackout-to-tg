@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб хтось нарешті винайшов кнопку «зробити всі справи й піти гуляти».\n\n🎉 Сьогодні відзначаємо:\n🎈 Міжнародний день захисту інформації",
+    "caption": "Доброго ранку! ☀️\n\nЯкщо зранку життя не дає інструкції, скористайся методом наукового тику. Обережно.\n\n🎉 Сьогодні відзначаємо:\n🎈 День різдвяних вогників (без релігійного змісту)",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/autumn/74.jpg",
-    "image_file": "morning/pict/autumn/74.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/49.jpg",
+    "image_file": "morning/pict/winter/49.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Хай плани на завтра будуть добрими, а ніч — ще добрішою.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/26.jpg",
-    "image_file": "evening/pict/26.jpg"
+    "caption": "Хай у снах люди спершу думають, а потім говорять. Фантастика!",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/23.jpg",
+    "image_file": "evening/pict/23.jpg"
   },
   "holidays": [
     {
       "type": "F",
-      "name": "Міжнародний день захисту інформації"
+      "name": "День різдвяних вогників (без релігійного змісту)"
     }
   ],
   "birthdays": []
