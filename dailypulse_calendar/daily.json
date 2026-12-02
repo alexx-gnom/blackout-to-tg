@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nЯкщо зранку життя не дає інструкції, скористайся методом наукового тику. Обережно.\n\n🎉 Сьогодні відзначаємо:\n🎈 День різдвяних вогників (без релігійного змісту)",
+    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб сьогодні ніхто не надсилав голосових на сім хвилин.\n\n🎉 Сьогодні відзначаємо:\n🎈 Всесвітній день комп'ютерної грамотності",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/49.jpg",
-    "image_file": "morning/pict/winter/49.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/35.jpg",
+    "image_file": "morning/pict/winter/35.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Хай у снах люди спершу думають, а потім говорять. Фантастика!",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/23.jpg",
-    "image_file": "evening/pict/23.jpg"
+    "caption": "На добраніч! План порятунку світу перенесено на робочий час.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/34.jpg",
+    "image_file": "evening/pict/34.jpg"
   },
   "holidays": [
     {
       "type": "F",
-      "name": "День різдвяних вогників (без релігійного змісту)"
+      "name": "Всесвітній день комп'ютерної грамотності"
     }
   ],
   "birthdays": []
