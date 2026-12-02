@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб сьогодні ніхто не надсилав голосових на сім хвилин.\n\n🎉 Сьогодні відзначаємо:\n🎈 Всесвітній день комп'ютерної грамотності",
+    "caption": "Доброго ранку! ☀️\n\nРанок — чудовий час для великих рішень. Наприклад, скільки ложок цукру класти.\n\n🎉 Сьогодні відзначаємо:\n🌍 Міжнародний день людей з інвалідністю",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/35.jpg",
-    "image_file": "morning/pict/winter/35.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/78.jpg",
+    "image_file": "morning/pict/winter/78.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "На добраніч! План порятунку світу перенесено на робочий час.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/34.jpg",
-    "image_file": "evening/pict/34.jpg"
+    "caption": "Спи міцно. Чужі геніальні поради нікуди не подінуться.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/51.jpg",
+    "image_file": "evening/pict/51.jpg"
   },
   "holidays": [
     {
-      "type": "F",
-      "name": "Всесвітній день комп'ютерної грамотності"
+      "type": "I",
+      "name": "Міжнародний день людей з інвалідністю"
     }
   ],
   "birthdays": []
