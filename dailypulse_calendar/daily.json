@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nЯкщо хочеться все кинути, кинь хоча б цукерку до рота.\n\n🎉 Сьогодні відзначаємо:\n🌍 Міжнародний день волонтера",
+    "caption": "Доброго ранку! ☀️\n\nХай чайник закипить швидше, ніж хтось почне давати поради.\n\n🎉 Сьогодні відзначаємо:\n🇺🇦 День Збройних Сил України",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/44.jpg",
-    "image_file": "morning/pict/winter/44.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/33.jpg",
+    "image_file": "morning/pict/winter/33.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "На добраніч! Ремонт у голові переноситься на невизначений термін.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/09.jpg",
-    "image_file": "evening/pict/09.jpg"
+    "caption": "Хай ніч не пропонує оновитися саме тоді, коли засинаєш.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/45.jpg",
+    "image_file": "evening/pict/45.jpg"
   },
   "holidays": [
     {
-      "type": "I",
-      "name": "Міжнародний день волонтера"
+      "type": "U",
+      "name": "День Збройних Сил України"
     }
   ],
   "birthdays": []
