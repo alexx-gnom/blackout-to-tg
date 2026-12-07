@@ -1,24 +1,28 @@
 {
   "version": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nХай чайник закипить швидше, ніж хтось почне давати поради.\n\n🎉 Сьогодні відзначаємо:\n🇺🇦 День Збройних Сил України",
+    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб жоден чат сьогодні не починався словами «колеги, є питання».\n\n🎉 Сьогодні відзначаємо:\n🇺🇦 День місцевого самоврядування\n🌍 Міжнародний день цивільної авіації",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/33.jpg",
-    "image_file": "morning/pict/winter/33.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/07.jpg",
+    "image_file": "morning/pict/winter/07.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Хай ніч не пропонує оновитися саме тоді, коли засинаєш.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/45.jpg",
-    "image_file": "evening/pict/45.jpg"
+    "caption": "Нехай подушка ніколи не нагрівається швидше за терпіння.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/69.jpg",
+    "image_file": "evening/pict/69.jpg"
   },
   "holidays": [
     {
       "type": "U",
-      "name": "День Збройних Сил України"
+      "name": "День місцевого самоврядування"
+    },
+    {
+      "type": "I",
+      "name": "Міжнародний день цивільної авіації"
     }
   ],
   "birthdays": []
