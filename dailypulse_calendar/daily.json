@@ -1,28 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб жоден чат сьогодні не починався словами «колеги, є питання».\n\n🎉 Сьогодні відзначаємо:\n🇺🇦 День місцевого самоврядування\n🌍 Міжнародний день цивільної авіації",
+    "caption": "Доброго ранку! ☀️\n\nЯкщо ранок здається суворим, покажи йому смішний мем.\n\n🎉 Сьогодні відзначаємо:\n🎈 День мандрівника в часі",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/07.jpg",
-    "image_file": "morning/pict/winter/07.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/29.jpg",
+    "image_file": "morning/pict/winter/29.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Нехай подушка ніколи не нагрівається швидше за терпіння.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/69.jpg",
-    "image_file": "evening/pict/69.jpg"
+    "caption": "Хай усі турботи пропустять нічний рейс до твоєї голови.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/12.jpg",
+    "image_file": "evening/pict/12.jpg"
   },
   "holidays": [
     {
-      "type": "U",
-      "name": "День місцевого самоврядування"
-    },
-    {
-      "type": "I",
-      "name": "Міжнародний день цивільної авіації"
+      "type": "F",
+      "name": "День мандрівника в часі"
     }
   ],
   "birthdays": []
