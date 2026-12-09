@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nЯкщо ранок здається суворим, покажи йому смішний мем.\n\n🎉 Сьогодні відзначаємо:\n🎈 День мандрівника в часі",
+    "caption": "Доброго ранку! ☀️\n\nНехай сьогодні будь-який форс-мажор виявиться просто неправильною тривогою.\n\n🎉 Сьогодні відзначаємо:\n🌍 Міжнародний день боротьби з корупцією",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/29.jpg",
-    "image_file": "morning/pict/winter/29.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/11.jpg",
+    "image_file": "morning/pict/winter/11.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Хай усі турботи пропустять нічний рейс до твоєї голови.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/12.jpg",
-    "image_file": "evening/pict/12.jpg"
+    "caption": "На добраніч! Нехай сни не вимагають домашнього завдання.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/63.jpg",
+    "image_file": "evening/pict/63.jpg"
   },
   "holidays": [
     {
-      "type": "F",
-      "name": "День мандрівника в часі"
+      "type": "I",
+      "name": "Міжнародний день боротьби з корупцією"
     }
   ],
   "birthdays": []
