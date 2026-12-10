@@ -1,25 +1,27 @@
 {
   "version": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nНехай сьогодні будь-який форс-мажор виявиться просто неправильною тривогою.\n\n🎉 Сьогодні відзначаємо:\n🌍 Міжнародний день боротьби з корупцією",
+    "caption": "Доброго ранку! ☀️\n\nНехай сьогодні все буде на своєму місці, включно з ключами.\n\n🎉 Сьогодні відзначаємо:\n🌍 День прав людини\n\n🎂 Сьогодні день народження:\n🎁 GnOM",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/11.jpg",
-    "image_file": "morning/pict/winter/11.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/45.jpg",
+    "image_file": "morning/pict/winter/45.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "На добраніч! Нехай сни не вимагають домашнього завдання.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/63.jpg",
-    "image_file": "evening/pict/63.jpg"
+    "caption": "Бажаю ночі без випадкового відкриття робочого чату.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/11.jpg",
+    "image_file": "evening/pict/11.jpg"
   },
   "holidays": [
     {
       "type": "I",
-      "name": "Міжнародний день боротьби з корупцією"
+      "name": "День прав людини"
     }
   ],
-  "birthdays": []
+  "birthdays": [
+    "GnOM"
+  ]
 }
