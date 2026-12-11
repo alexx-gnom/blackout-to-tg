@@ -1,27 +1,25 @@
 {
   "version": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nНехай сьогодні все буде на своєму місці, включно з ключами.\n\n🎉 Сьогодні відзначаємо:\n🌍 День прав людини\n\n🎂 Сьогодні день народження:\n🎁 GnOM",
+    "caption": "Доброго ранку! ☀️\n\nЯкщо вранці відчуваєш себе картоплею — не сумуй, картоплю всі люблять.\n\n🎉 Сьогодні відзначаємо:\n🌍 Міжнародний день гір",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/45.jpg",
-    "image_file": "morning/pict/winter/45.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/36.jpg",
+    "image_file": "morning/pict/winter/36.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Бажаю ночі без випадкового відкриття робочого чату.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/11.jpg",
-    "image_file": "evening/pict/11.jpg"
+    "caption": "Відпочинь. Завтра знову знайдеться кому всіх рятувати.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/32.jpg",
+    "image_file": "evening/pict/32.jpg"
   },
   "holidays": [
     {
       "type": "I",
-      "name": "День прав людини"
+      "name": "Міжнародний день гір"
     }
   ],
-  "birthdays": [
-    "GnOM"
-  ]
+  "birthdays": []
 }
