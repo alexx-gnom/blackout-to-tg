@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nЯкщо вранці відчуваєш себе картоплею — не сумуй, картоплю всі люблять.\n\n🎉 Сьогодні відзначаємо:\n🌍 Міжнародний день гір",
+    "caption": "Доброго ранку! ☀️\n\nБажаю дня, коли всі навколо вчасно згадуватимуть слово «будь ласка».\n\n🎉 Сьогодні відзначаємо:\n🎈 День пряникового будиночка",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/36.jpg",
-    "image_file": "morning/pict/winter/36.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/37.jpg",
+    "image_file": "morning/pict/winter/37.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Відпочинь. Завтра знову знайдеться кому всіх рятувати.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/32.jpg",
-    "image_file": "evening/pict/32.jpg"
+    "caption": "Нехай сьогодні жоден комар не вважає тебе вечерею.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/18.jpg",
+    "image_file": "evening/pict/18.jpg"
   },
   "holidays": [
     {
-      "type": "I",
-      "name": "Міжнародний день гір"
+      "type": "F",
+      "name": "День пряникового будиночка"
     }
   ],
   "birthdays": []
