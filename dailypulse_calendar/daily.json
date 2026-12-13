@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nБажаю дня, коли всі навколо вчасно згадуватимуть слово «будь ласка».\n\n🎉 Сьогодні відзначаємо:\n🎈 День пряникового будиночка",
+    "caption": "Доброго ранку! ☀️\n\nНе шукай легких шляхів. Шукай шлях без зайвих людей із порадами.\n\n🎉 Сьогодні відзначаємо:\n🎈 День гарячого какао",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/37.jpg",
-    "image_file": "morning/pict/winter/37.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/75.jpg",
+    "image_file": "morning/pict/winter/75.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Нехай сьогодні жоден комар не вважає тебе вечерею.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/18.jpg",
-    "image_file": "evening/pict/18.jpg"
+    "caption": "Спи. Ніч не повинна бути продуктивною.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/36.jpg",
+    "image_file": "evening/pict/36.jpg"
   },
   "holidays": [
     {
       "type": "F",
-      "name": "День пряникового будиночка"
+      "name": "День гарячого какао"
     }
   ],
   "birthdays": []
