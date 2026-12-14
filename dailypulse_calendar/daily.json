@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nНе шукай легких шляхів. Шукай шлях без зайвих людей із порадами.\n\n🎉 Сьогодні відзначаємо:\n🎈 День гарячого какао",
+    "caption": "Доброго ранку! ☀️\n\nНехай всі «терміново» сьогодні виявляться «можна завтра».\n\n🎉 Сьогодні відзначаємо:\n🎈 Міжнародний день мавп",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/75.jpg",
-    "image_file": "morning/pict/winter/75.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/22.jpg",
+    "image_file": "morning/pict/winter/22.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Спи. Ніч не повинна бути продуктивною.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/36.jpg",
-    "image_file": "evening/pict/36.jpg"
+    "caption": "Бажаю відпочинку, як у капібари: без поспіху й зайвих емоцій.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/61.jpg",
+    "image_file": "evening/pict/61.jpg"
   },
   "holidays": [
     {
       "type": "F",
-      "name": "День гарячого какао"
+      "name": "Міжнародний день мавп"
     }
   ],
   "birthdays": []
