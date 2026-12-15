@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nНехай всі «терміново» сьогодні виявляться «можна завтра».\n\n🎉 Сьогодні відзначаємо:\n🎈 Міжнародний день мавп",
+    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб твій день не починався словами «у нас тут невеличка проблема».\n\n🎉 Сьогодні відзначаємо:\n🎈 Міжнародний день чаю",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/22.jpg",
-    "image_file": "morning/pict/winter/22.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/71.jpg",
+    "image_file": "morning/pict/winter/71.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Бажаю відпочинку, як у капібари: без поспіху й зайвих емоцій.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/61.jpg",
-    "image_file": "evening/pict/61.jpg"
+    "caption": "Хай усе непотрібне сьогодні лишиться за порогом сну.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/06.jpg",
+    "image_file": "evening/pict/06.jpg"
   },
   "holidays": [
     {
       "type": "F",
-      "name": "Міжнародний день мавп"
+      "name": "Міжнародний день чаю"
     }
   ],
   "birthdays": []
