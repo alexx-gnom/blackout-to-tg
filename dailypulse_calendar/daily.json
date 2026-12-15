@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб твій день не починався словами «у нас тут невеличка проблема».\n\n🎉 Сьогодні відзначаємо:\n🎈 Міжнародний день чаю",
+    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб сьогодні ти отримав більше подяк, ніж нових завдань.\n\n🎉 Сьогодні відзначаємо:\n🎈 День усього, що в шоколаді",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/71.jpg",
-    "image_file": "morning/pict/winter/71.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/13.jpg",
+    "image_file": "morning/pict/winter/13.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Хай усе непотрібне сьогодні лишиться за порогом сну.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/06.jpg",
-    "image_file": "evening/pict/06.jpg"
+    "caption": "Бажаю побільше затишку й поменше нічних експедицій до холодильника.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/50.jpg",
+    "image_file": "evening/pict/50.jpg"
   },
   "holidays": [
     {
       "type": "F",
-      "name": "Міжнародний день чаю"
+      "name": "День усього, що в шоколаді"
     }
   ],
   "birthdays": []
