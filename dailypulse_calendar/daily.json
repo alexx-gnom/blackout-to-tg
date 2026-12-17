@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб сьогодні ти отримав більше подяк, ніж нових завдань.\n\n🎉 Сьогодні відзначаємо:\n🎈 День усього, що в шоколаді",
+    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб всі дивні збіги виявилися удачею, а не новою роботою.\n\n🎉 Сьогодні відзначаємо:\n🎈 День кленового сиропу",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/13.jpg",
-    "image_file": "morning/pict/winter/13.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/74.jpg",
+    "image_file": "morning/pict/winter/74.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Бажаю побільше затишку й поменше нічних експедицій до холодильника.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/50.jpg",
-    "image_file": "evening/pict/50.jpg"
+    "caption": "Час від'єднатися від реальності. Підключення — завтра.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/24.jpg",
+    "image_file": "evening/pict/24.jpg"
   },
   "holidays": [
     {
       "type": "F",
-      "name": "День усього, що в шоколаді"
+      "name": "День кленового сиропу"
     }
   ],
   "birthdays": []
