@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб всі дивні збіги виявилися удачею, а не новою роботою.\n\n🎉 Сьогодні відзначаємо:\n🎈 День кленового сиропу",
+    "caption": "Доброго ранку! ☀️\n\nЯкщо щось не виходить з першого разу, перевір, чи була кава.\n\n🎉 Сьогодні відзначаємо:\n🌍 Міжнародний день мігранта",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/74.jpg",
-    "image_file": "morning/pict/winter/74.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/06.jpg",
+    "image_file": "morning/pict/winter/06.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Час від'єднатися від реальності. Підключення — завтра.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/24.jpg",
-    "image_file": "evening/pict/24.jpg"
+    "caption": "Нехай ніч компенсує всі сьогоднішні «треба».",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/31.jpg",
+    "image_file": "evening/pict/31.jpg"
   },
   "holidays": [
     {
-      "type": "F",
-      "name": "День кленового сиропу"
+      "type": "I",
+      "name": "Міжнародний день мігранта"
     }
   ],
   "birthdays": []
