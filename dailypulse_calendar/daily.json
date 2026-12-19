@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nЯкщо щось не виходить з першого разу, перевір, чи була кава.\n\n🎉 Сьогодні відзначаємо:\n🌍 Міжнародний день мігранта",
+    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб у кожного «ой ні» знайшлося своє «та нічого страшного».\n\n🎉 Сьогодні відзначаємо:\n🎈 День вічнозелених рослин",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/06.jpg",
-    "image_file": "morning/pict/winter/06.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/46.jpg",
+    "image_file": "morning/pict/winter/46.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Нехай ніч компенсує всі сьогоднішні «треба».",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/31.jpg",
-    "image_file": "evening/pict/31.jpg"
+    "caption": "Хай подушка збереже твої мрії, а не список справ.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/02.jpg",
+    "image_file": "evening/pict/02.jpg"
   },
   "holidays": [
     {
-      "type": "I",
-      "name": "Міжнародний день мігранта"
+      "type": "F",
+      "name": "День вічнозелених рослин"
     }
   ],
   "birthdays": []
