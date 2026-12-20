@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб у кожного «ой ні» знайшлося своє «та нічого страшного».\n\n🎉 Сьогодні відзначаємо:\n🎈 День вічнозелених рослин",
+    "caption": "Доброго ранку! ☀️\n\nЯкщо від тебе знову чекають неможливого, попроси хоча б гарний саундтрек.\n\n🎉 Сьогодні відзначаємо:\n🌍 Міжнародний день солідарності людей",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/46.jpg",
-    "image_file": "morning/pict/winter/46.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/69.jpg",
+    "image_file": "morning/pict/winter/69.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Хай подушка збереже твої мрії, а не список справ.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/02.jpg",
-    "image_file": "evening/pict/02.jpg"
+    "caption": "Не бери смартфон у ліжко. Він знову почне розповідати цікаве.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/25.jpg",
+    "image_file": "evening/pict/25.jpg"
   },
   "holidays": [
     {
-      "type": "F",
-      "name": "День вічнозелених рослин"
+      "type": "I",
+      "name": "Міжнародний день солідарності людей"
     }
   ],
   "birthdays": []
