@@ -1,24 +1,28 @@
 {
   "version": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nЯкщо від тебе знову чекають неможливого, попроси хоча б гарний саундтрек.\n\n🎉 Сьогодні відзначаємо:\n🌍 Міжнародний день солідарності людей",
+    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб у будь-якій незрозумілій ситуації знаходилася пауза на чай.\n\n🎉 Сьогодні відзначаємо:\n🌍 Всесвітній день медитації\n🌍 Всесвітній день баскетболу",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/69.jpg",
-    "image_file": "morning/pict/winter/69.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/10.jpg",
+    "image_file": "morning/pict/winter/10.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Не бери смартфон у ліжко. Він знову почне розповідати цікаве.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/25.jpg",
-    "image_file": "evening/pict/25.jpg"
+    "caption": "Після десятої вечора здоровий глузд має право на вихідний.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/01.jpg",
+    "image_file": "evening/pict/01.jpg"
   },
   "holidays": [
     {
       "type": "I",
-      "name": "Міжнародний день солідарності людей"
+      "name": "Всесвітній день медитації"
+    },
+    {
+      "type": "I",
+      "name": "Всесвітній день баскетболу"
     }
   ],
   "birthdays": []
