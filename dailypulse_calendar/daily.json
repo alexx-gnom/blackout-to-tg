@@ -1,28 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб у будь-якій незрозумілій ситуації знаходилася пауза на чай.\n\n🎉 Сьогодні відзначаємо:\n🌍 Всесвітній день медитації\n🌍 Всесвітній день баскетболу",
+    "caption": "Доброго ранку! ☀️\n\nНехай сьогодні навіть погані прогнози сором'язливо не справдяться.\n\n🎉 Сьогодні відзначаємо:\n🇺🇦 День енергетика України",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/10.jpg",
-    "image_file": "morning/pict/winter/10.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/55.jpg",
+    "image_file": "morning/pict/winter/55.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Після десятої вечора здоровий глузд має право на вихідний.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/01.jpg",
-    "image_file": "evening/pict/01.jpg"
+    "caption": "Хай ніхто не розбудить питанням, на яке можна відповісти завтра.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/66.jpg",
+    "image_file": "evening/pict/66.jpg"
   },
   "holidays": [
     {
-      "type": "I",
-      "name": "Всесвітній день медитації"
-    },
-    {
-      "type": "I",
-      "name": "Всесвітній день баскетболу"
+      "type": "U",
+      "name": "День енергетика України"
     }
   ],
   "birthdays": []
