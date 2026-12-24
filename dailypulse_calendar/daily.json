@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nНехай твій день пройде без потреби гуглити «як заспокоїтися за 30 секунд».\n\n🎉 Сьогодні відзначаємо:\n🎈 День коріння",
+    "caption": "Доброго ранку! ☀️\n\nХай навіть випадково натиснуті кнопки сьогодні ведуть до успіху.\n\n🎉 Сьогодні відзначаємо:\n🎈 День ег-ногу",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/04.jpg",
-    "image_file": "morning/pict/winter/04.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/57.jpg",
+    "image_file": "morning/pict/winter/57.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Нехай тобі сняться люди, з якими можна просто помовчати.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/27.jpg",
-    "image_file": "evening/pict/27.jpg"
+    "caption": "Спи спокійно. Ніхто не вимагатиме пояснювальної за відпочинок.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/58.jpg",
+    "image_file": "evening/pict/58.jpg"
   },
   "holidays": [
     {
       "type": "F",
-      "name": "День коріння"
+      "name": "День ег-ногу"
     }
   ],
   "birthdays": []
