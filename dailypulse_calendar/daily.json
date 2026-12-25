@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nХай навіть випадково натиснуті кнопки сьогодні ведуть до успіху.\n\n🎉 Сьогодні відзначаємо:\n🎈 День ег-ногу",
+    "caption": "Доброго ранку! ☀️\n\nЯкщо настрій загубився, оголоси його в розшук із винагородою у вигляді шоколадки.\n\n🎉 Сьогодні відзначаємо:\n🎈 День гарбузового пирога",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/57.jpg",
-    "image_file": "morning/pict/winter/57.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/54.jpg",
+    "image_file": "morning/pict/winter/54.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Спи спокійно. Ніхто не вимагатиме пояснювальної за відпочинок.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/58.jpg",
-    "image_file": "evening/pict/58.jpg"
+    "caption": "Спи міцно! Твоє завтра ще не отримало права тебе турбувати.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/80.jpg",
+    "image_file": "evening/pict/80.jpg"
   },
   "holidays": [
     {
       "type": "F",
-      "name": "День ег-ногу"
+      "name": "День гарбузового пирога"
     }
   ],
   "birthdays": []
