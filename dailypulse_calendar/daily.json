@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nЯкщо настрій загубився, оголоси його в розшук із винагородою у вигляді шоколадки.\n\n🎉 Сьогодні відзначаємо:\n🎈 День гарбузового пирога",
+    "caption": "Доброго ранку! ☀️\n\nЯкщо справи підуть повільно, скажи, що це режим енергозбереження.\n\n🎉 Сьогодні відзначаємо:\n🎈 День подарунків (Boxing Day)",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/54.jpg",
-    "image_file": "morning/pict/winter/54.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/24.jpg",
+    "image_file": "morning/pict/winter/24.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Спи міцно! Твоє завтра ще не отримало права тебе турбувати.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/80.jpg",
-    "image_file": "evening/pict/80.jpg"
+    "caption": "Хай ніч буде тихою, як робочий чат після фрази «хто візьме це завдання?».",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/62.jpg",
+    "image_file": "evening/pict/62.jpg"
   },
   "holidays": [
     {
       "type": "F",
-      "name": "День гарбузового пирога"
+      "name": "День подарунків (Boxing Day)"
     }
   ],
   "birthdays": []
