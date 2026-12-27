@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nЯкщо справи підуть повільно, скажи, що це режим енергозбереження.\n\n🎉 Сьогодні відзначаємо:\n🎈 День подарунків (Boxing Day)",
+    "caption": "Доброго ранку! ☀️\n\nНехай жодна чужа паніка сьогодні не стане твоїм терміновим завданням.\n\n🎉 Сьогодні відзначаємо:\n🌍 Міжнародний день протиепідемічної готовності",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/24.jpg",
-    "image_file": "morning/pict/winter/24.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/68.jpg",
+    "image_file": "morning/pict/winter/68.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Хай ніч буде тихою, як робочий чат після фрази «хто візьме це завдання?».",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/62.jpg",
-    "image_file": "evening/pict/62.jpg"
+    "caption": "Відклади екран. Нехай сьогодні сяють тільки сни.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/56.jpg",
+    "image_file": "evening/pict/56.jpg"
   },
   "holidays": [
     {
-      "type": "F",
-      "name": "День подарунків (Boxing Day)"
+      "type": "I",
+      "name": "Міжнародний день протиепідемічної готовності"
     }
   ],
   "birthdays": []
