@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nНехай жодна чужа паніка сьогодні не стане твоїм терміновим завданням.\n\n🎉 Сьогодні відзначаємо:\n🌍 Міжнародний день протиепідемічної готовності",
+    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб удача причепилася до тебе й забула дорогу назад.\n\n🎉 Сьогодні відзначаємо:\n🎈 День гри в карти",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/68.jpg",
-    "image_file": "morning/pict/winter/68.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/61.jpg",
+    "image_file": "morning/pict/winter/61.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Відклади екран. Нехай сьогодні сяють тільки сни.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/56.jpg",
-    "image_file": "evening/pict/56.jpg"
+    "caption": "Бажаю ночі без боротьби за правильний бік ковдри.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/28.jpg",
+    "image_file": "evening/pict/28.jpg"
   },
   "holidays": [
     {
-      "type": "I",
-      "name": "Міжнародний день протиепідемічної готовності"
+      "type": "F",
+      "name": "День гри в карти"
     }
   ],
   "birthdays": []
