@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nБританські вчені знову щось довели. А ти доведи, що можеш спокійно допити чай.\n\n🎉 Сьогодні відзначаємо:\n🎈 День бекону",
+    "caption": "Доброго ранку! ☀️\n\nЯкщо щось пішло не так, просто скажи: «Це був тест». І запиши результат.\n\n🎉 Сьогодні відзначаємо:\n🎈 Переддень Нового року",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/53.jpg",
-    "image_file": "morning/pict/winter/53.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/02.jpg",
+    "image_file": "morning/pict/winter/02.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Нехай ранок не заздрить, як затишно тобі сьогодні ввечері.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/54.jpg",
-    "image_file": "evening/pict/54.jpg"
+    "caption": "Нехай єдиним обов'язком на вечір буде зручно влаштуватися.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/17.jpg",
+    "image_file": "evening/pict/17.jpg"
   },
   "holidays": [
     {
       "type": "F",
-      "name": "День бекону"
+      "name": "Переддень Нового року"
     }
   ],
   "birthdays": []
