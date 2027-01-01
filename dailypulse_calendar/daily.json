@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nЯкщо щось пішло не так, просто скажи: «Це був тест». І запиши результат.\n\n🎉 Сьогодні відзначаємо:\n🎈 Переддень Нового року",
+    "caption": "Доброго ранку! ☀️\n\nКажуть, понеділок важкий день. Добре, що можна звинуватити його в будь-який день тижня.\n\n🎉 Сьогодні відзначаємо:\n🇺🇦 Новий рік",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/02.jpg",
-    "image_file": "morning/pict/winter/02.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/26.jpg",
+    "image_file": "morning/pict/winter/26.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Нехай єдиним обов'язком на вечір буде зручно влаштуватися.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/17.jpg",
-    "image_file": "evening/pict/17.jpg"
+    "caption": "Час перейти в режим енергозбереження. Без оновлень до ранку.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/20.jpg",
+    "image_file": "evening/pict/20.jpg"
   },
   "holidays": [
     {
-      "type": "F",
-      "name": "Переддень Нового року"
+      "type": "U",
+      "name": "Новий рік"
     }
   ],
   "birthdays": []
