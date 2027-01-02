@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "timezone": "Europe/Kyiv",
   "morning": {
     "time": "07:00",
-    "caption": "Доброго ранку! ☀️\n\nКажуть, понеділок важкий день. Добре, що можна звинуватити його в будь-який день тижня.\n\n🎉 Сьогодні відзначаємо:\n🇺🇦 Новий рік",
+    "caption": "Доброго ранку! ☀️\n\nБажаю, щоб усі твої геніальні плани не вимагали вставати ще раніше.\n\n🎉 Сьогодні відзначаємо:\n🎈 Всесвітній день інтроверта",
     "extra_text": "",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/26.jpg",
-    "image_file": "morning/pict/winter/26.jpg"
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/morning/pict/winter/64.jpg",
+    "image_file": "morning/pict/winter/64.jpg"
   },
   "evening": {
     "time": "21:55",
-    "caption": "Час перейти в режим енергозбереження. Без оновлень до ранку.",
-    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/20.jpg",
-    "image_file": "evening/pict/20.jpg"
+    "caption": "Нехай кнопка «не турбувати» сьогодні працює бездоганно.",
+    "image_url": "https://raw.githubusercontent.com/alexx-gnom/blackout-to-tg/main/evening/pict/37.jpg",
+    "image_file": "evening/pict/37.jpg"
   },
   "holidays": [
     {
-      "type": "U",
-      "name": "Новий рік"
+      "type": "A",
+      "name": "Всесвітній день інтроверта"
     }
   ],
   "birthdays": []
